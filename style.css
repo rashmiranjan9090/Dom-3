@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex ;
+    align-items: center;
+    justify-content: center;
+
+}
+#container{
+    width: 370px;
+    height: 500px;
+    position: relative;
+    background-color: whitesmoke;
+}
+#container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#container i{
+    position: absolute;
+    font-size: 100px;
+    left: 50%;
+    top: 50%;
+    opacity: 0;
+    background-image: url('https://imgs.search.brave.com/n6ivZdC0J2DpKuHwHnJ26xT0D4Ur4PhNTBw1llVMdnM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS12ZWN0/b3IvZ3JhZGllbnQt/YmFja2dyb3VuZF82/ODcwOC05MjQuanBn/P3NlbXQ9YWlzX2lu/Y29taW5nJnc9NzQw/JnE9ODA');
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    transition: all ease 0.4s;
+    /* background: linear-gradient(purple,pink); */
+    transform: translate(-50%,-50%) scale(0) rotate(-60deg);
+    /* background-color: aliceblue; */
+}
